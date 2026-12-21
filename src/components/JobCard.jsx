@@ -1,9 +1,10 @@
 import { formatPostedAge } from '../lib/format.js';
 import CompanyLogo from './CompanyLogo.jsx';
 import Icon from './Icon.jsx';
+import JobBadge from './JobBadge.jsx';
 import styles from './JobCard.module.css';
 
-export default function JobCard({ job, selected, onSelect }) {
+export default function JobCard({ job, badge, selected, onSelect }) {
   return (
     <article
       className={`${styles.card} ${selected ? styles.selected : ''}`}
@@ -19,6 +20,11 @@ export default function JobCard({ job, selected, onSelect }) {
         <div className={styles.meta}>
           {job.location} · {formatPostedAge(job.postedDaysAgo)}
         </div>
+        {badge && (
+          <div className={styles.badge}>
+            <JobBadge badge={badge} />
+          </div>
+        )}
       </div>
       <div className={styles.actions}>
         <button aria-label="Save job" onClick={(e) => e.stopPropagation()}>

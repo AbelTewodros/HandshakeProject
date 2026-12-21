@@ -58,3 +58,7 @@
   background: none;
   color: var(--color-text);
 }
+
+.badge {
+  margin-top: 10px;
+}

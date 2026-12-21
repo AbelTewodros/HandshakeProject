@@ -1,0 +1,68 @@
+.wrapper {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  height: 22px;
+  padding: 0 8px;
+  border-radius: var(--radius-pill);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.verified {
+  background: var(--color-badge-recruiting-bg);
+  color: var(--color-badge-recruiting-text);
+}
+
+.crowd {
+  background: var(--color-badge-crowd-bg);
+  color: var(--color-badge-crowd-text);
+}
+
+.info {
+  position: relative;
+  display: grid;
+  place-items: center;
+  padding: 2px;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: var(--color-text-muted);
+}
+
+.info:hover,
+.info:focus-visible {
+  color: var(--color-text);
+}
+
+/* Opens below the badge; shown on hover and keyboard focus. */
+.tooltip {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: -8px;
+  z-index: 10;
+  width: 230px;
+  padding: 8px 10px;
+  border-radius: var(--radius-md);
+  background: var(--color-brand-dark);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.4;
+  text-align: left;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 120ms ease;
+  pointer-events: none;
+}
+
+.info:hover .tooltip,
+.info:focus-visible .tooltip {
+  opacity: 1;
+  visibility: visible;
+}

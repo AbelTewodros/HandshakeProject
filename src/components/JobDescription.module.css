@@ -1,0 +1,28 @@
+.section {
+  padding: 24px 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.heading {
+  margin: 0 0 16px;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.subheading {
+  margin: 20px 0 8px;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.text,
+.list {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #2e2e2e;
+}
+
+.list {
+  padding-left: 20px;
+}

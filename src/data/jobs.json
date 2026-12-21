@@ -1,0 +1,272 @@
+[
+  {
+    "id": "j1",
+    "title": "Software Engineer Intern",
+    "company": "Relativity Space",
+    "industry": "Aerospace",
+    "location": "Long Beach, CA",
+    "workMode": "Onsite",
+    "pay": "$39–44/hr",
+    "type": "Internship",
+    "dates": "Jun 14 – Sep 3, 2027",
+    "applyType": "handshake",
+    "postedDaysAgo": 10,
+    "lastRecruiterActionDaysAgo": 2,
+    "promptedCount": null,
+    "about": "Building reusable rockets for satellite launch and future missions beyond Earth orbit.",
+    "description": "Join the Mission Software team building the software that tests, releases and runs on the Terran R launch vehicle.",
+    "responsibilities": [
+      "Build Python automation for testing and deploying vehicle software",
+      "Write clean, testable code alongside experienced engineers",
+      "Work with propulsion, avionics and test engineers"
+    ],
+    "qualifications": [
+      "Pursuing a Bachelor's in Computer Science or a related field",
+      "Fluent in at least one language such as Python or C++",
+      "Curious about aerospace (no prior experience required)"
+    ]
+  },
+  {
+    "id": "j2",
+    "title": "Software Engineering Intern",
+    "company": "Notion",
+    "industry": "Software",
+    "location": "San Francisco, CA",
+    "workMode": "Onsite",
+    "pay": "$55/hr",
+    "type": "Internship",
+    "dates": "Jun 7 – Aug 27, 2027",
+    "applyType": "handshake",
+    "postedDaysAgo": 14,
+    "lastRecruiterActionDaysAgo": 3,
+    "promptedCount": null,
+    "about": "A connected workspace for docs, projects and knowledge.",
+    "description": "Build product features used by millions of people across frontend and backend systems.",
+    "responsibilities": [
+      "Ship end-to-end features with a product team",
+      "Participate in code reviews",
+      "Write tests and maintain code quality"
+    ],
+    "qualifications": [
+      "Junior or senior pursuing a CS degree",
+      "Experience with JavaScript, TypeScript or Python",
+      "Strong problem-solving and communication skills"
+    ]
+  },
+  {
+    "id": "j3",
+    "title": "Software Engineer Intern",
+    "company": "Duolingo",
+    "industry": "Education Technology",
+    "location": "Pittsburgh, PA",
+    "workMode": "Hybrid",
+    "pay": "$50/hr",
+    "type": "Internship",
+    "dates": "Jun 1 – Aug 21, 2027",
+    "applyType": "handshake",
+    "postedDaysAgo": 45,
+    "lastRecruiterActionDaysAgo": 21,
+    "promptedCount": null,
+    "about": "Making language learning free and fun.",
+    "description": "Work on a product team improving the learning experience for millions of learners.",
+    "responsibilities": [
+      "Build and test new learner-facing features",
+      "Analyze experiment results with your team",
+      "Collaborate with designers and product managers"
+    ],
+    "qualifications": [
+      "Pursuing a degree in Computer Science or a related field",
+      "Experience with at least one programming language",
+      "Interest in education and product development"
+    ]
+  },
+  {
+    "id": "j4",
+    "title": "Software Engineering Intern",
+    "company": "Stripe",
+    "industry": "Financial Technology",
+    "location": "Seattle, WA",
+    "workMode": "Onsite",
+    "pay": "$58/hr",
+    "type": "Internship",
+    "dates": "Jun 7 – Aug 27, 2027",
+    "applyType": "external",
+    "postedDaysAgo": 30,
+    "lastRecruiterActionDaysAgo": null,
+    "promptedCount": 60,
+    "about": "Financial infrastructure for businesses on the internet.",
+    "description": "Build reliable backend systems that move money for businesses around the world.",
+    "responsibilities": [
+      "Design and ship a project with your team",
+      "Write well-tested, production-quality code",
+      "Learn how large-scale payment systems stay reliable"
+    ],
+    "qualifications": [
+      "Pursuing a degree in Computer Science or a related field",
+      "Experience with any backend language",
+      "Graduating between Dec 2027 and Jun 2028"
+    ]
+  },
+  {
+    "id": "j5",
+    "title": "Software Engineering Intern",
+    "company": "Databricks",
+    "industry": "Data & AI",
+    "location": "Mountain View, CA",
+    "workMode": "Onsite",
+    "pay": "$56/hr",
+    "type": "Internship",
+    "dates": "May 24 – Aug 13, 2027",
+    "applyType": "external",
+    "postedDaysAgo": 35,
+    "lastRecruiterActionDaysAgo": null,
+    "promptedCount": 40,
+    "about": "A data and AI platform for analytics and machine learning.",
+    "description": "Work on distributed systems that process data at massive scale.",
+    "responsibilities": [
+      "Build features in a distributed data platform",
+      "Improve performance and reliability",
+      "Present your project at the end of the summer"
+    ],
+    "qualifications": [
+      "Pursuing a degree in Computer Science",
+      "Strong data structures and algorithms foundation",
+      "Experience with Python, Java or Scala"
+    ]
+  },
+  {
+    "id": "j6",
+    "title": "Software Engineer Intern",
+    "company": "Roblox",
+    "industry": "Gaming",
+    "location": "San Mateo, CA",
+    "workMode": "Onsite",
+    "pay": "$54/hr",
+    "type": "Internship",
+    "dates": "Jun 7 – Aug 27, 2027",
+    "applyType": "external",
+    "postedDaysAgo": 20,
+    "lastRecruiterActionDaysAgo": null,
+    "promptedCount": 30,
+    "about": "A platform where people create and play experiences together.",
+    "description": "Build systems that power experiences for millions of daily players.",
+    "responsibilities": [
+      "Own a project from design to launch",
+      "Work with engineers across the platform",
+      "Write and review production code"
+    ],
+    "qualifications": [
+      "Pursuing a degree in Computer Science or a related field",
+      "Experience with C++, Python or a similar language",
+      "Interest in games and creative platforms"
+    ]
+  },
+  {
+    "id": "j7",
+    "title": "Software Engineering Intern",
+    "company": "Uber",
+    "industry": "Transportation",
+    "location": "San Francisco, CA",
+    "workMode": "Hybrid",
+    "pay": "$52/hr",
+    "type": "Internship",
+    "dates": "Jun 14 – Sep 3, 2027",
+    "applyType": "external",
+    "postedDaysAgo": 70,
+    "lastRecruiterActionDaysAgo": null,
+    "promptedCount": 50,
+    "about": "A platform for rides, deliveries and freight.",
+    "description": "Build services that support millions of trips every day.",
+    "responsibilities": [
+      "Develop backend services with your team",
+      "Improve tools used by engineers across the company",
+      "Participate in design and code reviews"
+    ],
+    "qualifications": [
+      "Pursuing a degree in Computer Science or a related field",
+      "Experience with Go, Java or Python",
+      "Clear written and verbal communication"
+    ]
+  },
+  {
+    "id": "j8",
+    "title": "Software Engineering Intern",
+    "company": "DoorDash",
+    "industry": "Logistics",
+    "location": "San Francisco, CA",
+    "workMode": "Hybrid",
+    "pay": "$50/hr",
+    "type": "Internship",
+    "dates": "Jun 7 – Aug 27, 2027",
+    "applyType": "external",
+    "postedDaysAgo": 25,
+    "lastRecruiterActionDaysAgo": null,
+    "promptedCount": 25,
+    "about": "Connecting people with local businesses through delivery.",
+    "description": "Work on systems that power orders, couriers and merchants.",
+    "responsibilities": [
+      "Ship a feature used by customers or merchants",
+      "Write tests and monitor your service in production",
+      "Collaborate with product and design partners"
+    ],
+    "qualifications": [
+      "Pursuing a degree in Computer Science or a related field",
+      "Experience with at least one backend language",
+      "Strong problem-solving skills"
+    ]
+  },
+  {
+    "id": "j9",
+    "title": "Software Engineering Intern",
+    "company": "Western Digital",
+    "industry": "Hardware & Storage",
+    "location": "Irvine, CA",
+    "workMode": "Onsite",
+    "pay": "$35/hr",
+    "type": "Internship",
+    "dates": "Jun 14 – Sep 3, 2027",
+    "applyType": "external",
+    "postedDaysAgo": 5,
+    "lastRecruiterActionDaysAgo": null,
+    "promptedCount": 20,
+    "about": "Data storage technology for devices and data centers.",
+    "description": "Build software and tools that support storage products.",
+    "responsibilities": [
+      "Develop and test software tools",
+      "Automate validation workflows",
+      "Document your work for the team"
+    ],
+    "qualifications": [
+      "Pursuing a degree in Computer Science or Computer Engineering",
+      "Experience with Python or C++",
+      "Familiarity with Linux"
+    ]
+  },
+  {
+    "id": "j10",
+    "title": "Applied AI Engineer Intern",
+    "company": "Silna Health",
+    "industry": "Healthcare Technology",
+    "location": "New York, NY",
+    "workMode": "Onsite",
+    "pay": "$9–10K/mo",
+    "type": "Internship",
+    "dates": "Jun 14 – Aug 27, 2027",
+    "applyType": "handshake",
+    "postedDaysAgo": 7,
+    "lastRecruiterActionDaysAgo": 6,
+    "promptedCount": null,
+    "about": "Automating treatment approvals between healthcare providers and insurers.",
+    "description": "Build agents and backend systems that automate work between providers and insurers.",
+    "responsibilities": [
+      "Build backend services in Python and Postgres",
+      "Help develop agents that work with web portals",
+      "Translate customer needs into shipped software"
+    ],
+    "qualifications": [
+      "Backend experience",
+      "Graduating May 2028 or earlier",
+      "Curiosity about software and agents"
+    ]
+  }
+]

@@ -1,0 +1,26 @@
+.section {
+  padding: 24px 0 48px;
+}
+
+.heading {
+  margin: 0 0 12px;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.text {
+  margin: 0 0 12px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #2e2e2e;
+}
+
+.link {
+  font-size: 15px;
+  color: #2340b8;
+  text-decoration: none;
+}
+
+.link:hover {
+  text-decoration: underline;
+}

@@ -22,3 +22,26 @@ export function findCheckInCandidate(applications, jobs, submittedJobIds = new S
   }
   return null;
 }
+
+const pluralDays = (n) => `${n} day${n === 1 ? '' : 's'}`;
+const formatDays = (days) => (days === 0 ? 'today' : `${pluralDays(days)} ago`);
+
+// Toast copy for clicking "Apply externally". Ties the check-in timing to
+// PROMPT_MIN_DAYS so the message can't drift from when the prompt opens.
+export function getExternalApplyMessage(job, existingApplication) {
+  const weeks = PROMPT_MIN_DAYS / 7;
+  if (existingApplication) {
+    const { appliedDaysAgo } = existingApplication;
+    const timing =
+      appliedDaysAgo < PROMPT_MIN_DAYS
+        ? `we'll check in ${pluralDays(PROMPT_MIN_DAYS - appliedDaysAgo)} from now`
+        : appliedDaysAgo <= PROMPT_MAX_DAYS
+          ? "we're asking whether you've heard back"
+          : 'the check-in window has passed';
+    return `You applied to ${job.company} ${formatDays(appliedDaysAgo)}; ${timing}.`;
+  }
+  return `Application recorded. In the real flow you'd continue on ${job.company}'s site. We'll check in about ${weeks} weeks from now to ask if you heard back.`;
+}
+
+// Shown when the prompt is dismissed. Expiry is derived from PROMPT_MAX_DAYS.
+export const CHECKIN_DISMISSED_MESSAGE = `In the real version, this check-in would appear again on your next visit, until it expires ${PROMPT_MAX_DAYS / 7} weeks after you applied.`;

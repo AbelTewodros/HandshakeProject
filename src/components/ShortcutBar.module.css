@@ -31,3 +31,11 @@
 .chip:hover {
   background: var(--color-bg-hover);
 }
+
+.active,
+.active:hover {
+  border-color: var(--color-brand-dark);
+  background: #eef2f2;
+  color: var(--color-text);
+  box-shadow: inset 0 0 0 1px var(--color-brand-dark);
+}

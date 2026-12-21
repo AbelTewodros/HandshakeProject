@@ -3,11 +3,16 @@
   bottom: 24px;
   left: 50%;
   z-index: 100;
+  display: flex;
+  align-items: center;
+  gap: 16px;
   padding: 12px 18px;
   border-radius: var(--radius-md);
   background: var(--color-brand-dark);
   color: #fff;
+  max-width: min(520px, calc(100vw - 32px));
   font-size: 15px;
+  line-height: 1.4;
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
   transform: translateX(-50%);
   animation: rise 160ms ease-out;
@@ -18,4 +23,23 @@
     opacity: 0;
     transform: translate(-50%, 8px);
   }
+}
+
+/* Lime text button, like Handshake's "Finish setup" accent on the dark surface. */
+.action {
+  flex: none;
+  padding: 6px 10px;
+  margin: -6px -8px -6px 0;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: none;
+  color: var(--color-brand-lime);
+  font-size: 15px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.action:hover,
+.action:focus-visible {
+  background: rgba(255, 255, 255, 0.1);
 }

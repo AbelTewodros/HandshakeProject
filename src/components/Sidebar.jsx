@@ -24,7 +24,11 @@ function NavGroup({ items }) {
     <ul className={styles.group}>
       {items.map((item) => (
         <li key={item.label}>
-          <a href="#" className={`${styles.item} ${item.active ? styles.active : ''}`}>
+          <a
+            href="#"
+            className={`${styles.item} ${item.active ? styles.active : ''}`}
+            data-out-of-scope={!item.active || undefined}
+          >
             <Icon name={item.icon} size={22} />
             <span>{item.label}</span>
             {item.tag && <span className={styles.tag}>{item.tag}</span>}
@@ -48,12 +52,12 @@ export default function Sidebar() {
         <NavGroup items={TERTIARY} />
       </nav>
       <div className={styles.footer}>
-        <button className={styles.setup}>
+        <button className={styles.setup} data-out-of-scope>
           <span className={styles.ring} />
           Finish setup
           <Icon name="chevronRight" size={18} className={styles.setupArrow} />
         </button>
-        <button className={styles.getApp}>
+        <button className={styles.getApp} data-out-of-scope>
           <Icon name="qr" size={16} />
           Get the app
         </button>

@@ -30,19 +30,19 @@ export default function JobDetail({ job, badge }) {
       )}
 
       <div className={styles.actions}>
-        <button className={styles.secondary}>
+        <button className={styles.secondary} data-out-of-scope>
           <Icon name="bookmark" size={18} />
           Save
         </button>
-        <button className={styles.secondary}>
+        <button className={styles.secondary} data-out-of-scope>
           Share
           <Icon name="chevronDown" size={16} />
         </button>
-        <button className={styles.primary}>
+        <button className={styles.primary} data-out-of-scope>
           {getApplyButtonLabel(job)}
           {isExternalApply(job) && <Icon name="external" size={16} />}
         </button>
-        <button className={styles.more} aria-label="More options">
+        <button className={styles.more} aria-label="More options" data-out-of-scope>
           <Icon name="more" size={20} />
         </button>
       </div>

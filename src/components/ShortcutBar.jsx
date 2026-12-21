@@ -13,7 +13,7 @@ export default function ShortcutBar() {
     <div className={styles.shortcutBar}>
       <span className={styles.label}>Shortcuts</span>
       {SHORTCUTS.map(({ emoji, label }) => (
-        <button key={label} className={styles.chip}>
+        <button key={label} className={styles.chip} data-out-of-scope>
           <span aria-hidden="true">{emoji}</span>
           {label}
         </button>

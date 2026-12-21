@@ -19,6 +19,7 @@ export default function App() {
   const [checkins, setCheckins] = useState(seedCheckins);
   // Chosen once on load; the prompt doesn't reopen for the next candidate mid-session.
   const [prompt, setPrompt] = useState(() => findCheckInCandidate(applications, jobs));
+  // { id, message } — a fresh id remounts Toast so repeat clicks restart its timer.
   const [toast, setToast] = useState(null);
 
   // Recomputed whenever a check-in is added, so badges update live.
@@ -28,16 +29,26 @@ export default function App() {
   );
   const selectedJob = jobs.find((job) => job.id === selectedId);
 
+  const showToast = (message) => setToast({ id: Date.now(), message });
+
   function handleCheckIn(answer) {
     setCheckins((prev) => [...prev, { jobId: prompt.job.id, daysAgo: 0, answer }]);
     setPrompt(null);
-    setToast('Thanks for checking in! Your answer helps other students.');
+    showToast('Thanks for checking in! Your answer helps other students.');
   }
 
   const clearToast = useCallback(() => setToast(null), []);
 
+  // Controls tagged data-out-of-scope are intentionally inert; one delegated
+  // handler explains that instead of each component wiring its own.
+  function handleOutOfScope(e) {
+    if (!e.target.closest('[data-out-of-scope]')) return;
+    e.preventDefault();
+    showToast('Not part of this prototype.');
+  }
+
   return (
-    <div className={styles.app}>
+    <div className={styles.app} onClick={handleOutOfScope}>
       <Sidebar />
       <main className={styles.main}>
         <TopNav />
@@ -59,7 +70,7 @@ export default function App() {
           onDismiss={() => setPrompt(null)}
         />
       )}
-      {toast && <Toast message={toast} onDone={clearToast} />}
+      {toast && <Toast key={toast.id} message={toast.message} onDone={clearToast} />}
     </div>
   );
 }

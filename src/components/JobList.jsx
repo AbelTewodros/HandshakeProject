@@ -9,7 +9,7 @@ export default function JobList({ jobs, badgesById, selectedId, onSelect }) {
         <span className={styles.count}>{jobs.length} jobs found</span>
         <label className={styles.sort}>
           Sort by
-          <button className={styles.sortButton}>
+          <button className={styles.sortButton} data-out-of-scope>
             Most relevant
             <Icon name="chevronDown" size={14} />
           </button>

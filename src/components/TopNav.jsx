@@ -3,7 +3,7 @@ import styles from './TopNav.module.css';
 
 const TABS = ['Search', 'Saved'];
 
-export default function TopNav({ notificationCount = 14, initials = 'AY' }) {
+export default function TopNav({ notificationCount = 14, initials = 'JD' }) {
   return (
     <header className={styles.topNav}>
       <h1 className={styles.title}>Jobs</h1>

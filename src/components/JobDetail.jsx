@@ -4,10 +4,11 @@ import AboutEmployer from './AboutEmployer.jsx';
 import AtAGlance from './AtAGlance.jsx';
 import CompanyLogo from './CompanyLogo.jsx';
 import Icon from './Icon.jsx';
+import JobBadge from './JobBadge.jsx';
 import JobDescription from './JobDescription.jsx';
 import styles from './JobDetail.module.css';
 
-export default function JobDetail({ job }) {
+export default function JobDetail({ job, badge }) {
   if (!job) return <div className={styles.empty}>Select a job to see details</div>;
 
   return (
@@ -22,6 +23,11 @@ export default function JobDetail({ job }) {
 
       <h1 className={styles.title}>{job.title}</h1>
       <p className={styles.posted}>{formatPostedLong(job.postedDaysAgo)}</p>
+      {badge && (
+        <div className={styles.badge}>
+          <JobBadge badge={badge} />
+        </div>
+      )}
 
       <div className={styles.actions}>
         <button className={styles.secondary}>

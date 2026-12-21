@@ -12,10 +12,10 @@
   --color-search-border: #b4e3c6;
   --color-banner: #cfdcfb;
   --color-notify: #d93b3b;
-  --color-handshake-badge-bg: #eef9d0;
-  --color-handshake-badge-text: #2f4a00;
-  --color-external-badge-bg: #f1f1f1;
-  --color-external-badge-text: #3d3d3d;
+  --color-badge-recruiting-bg: #eef9d0;
+  --color-badge-recruiting-text: #2f4a00;
+  --color-badge-crowd-bg: #e6eeff;
+  --color-badge-crowd-text: #1f3a8a;
 
   --radius-sm: 6px;
   --radius-md: 8px;

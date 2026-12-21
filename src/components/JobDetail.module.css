@@ -39,7 +39,7 @@
 }
 
 .posted {
-  margin: 0 0 20px;
+  margin: 0 0 16px;
   font-size: 15px;
   color: #2e2e2e;
 }
@@ -88,4 +88,8 @@
   padding: 8px;
   border: 0;
   background: none;
+}
+
+.badge {
+  margin: -4px 0 18px;
 }

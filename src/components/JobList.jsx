@@ -2,7 +2,7 @@ import Icon from './Icon.jsx';
 import JobCard from './JobCard.jsx';
 import styles from './JobList.module.css';
 
-export default function JobList({ jobs, selectedId, onSelect }) {
+export default function JobList({ jobs, badgesById, selectedId, onSelect }) {
   return (
     <section className={styles.list}>
       <div className={styles.header}>
@@ -16,7 +16,11 @@ export default function JobList({ jobs, selectedId, onSelect }) {
         </label>
       </div>
       {jobs.map((job) => (
-        <JobCard key={job.id} job={job} selected={job.id === selectedId} onSelect={onSelect} />
+        <JobCard
+          key={job.id}
+          job={job}
+          badge={badgesById[job.id]}
+          selected={job.id === selectedId} onSelect={onSelect} />
       ))}
     </section>
   );

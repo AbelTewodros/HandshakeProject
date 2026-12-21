@@ -1,0 +1,122 @@
+[
+  {
+    "id": "j1",
+    "title": "Software Engineer Intern",
+    "company": "Relativity Space",
+    "location": "Long Beach, CA",
+    "pay": "$39–44/hr",
+    "type": "Internship",
+    "applyType": "handshake",
+    "postedDaysAgo": 10,
+    "lastRecruiterActionDaysAgo": 2,
+    "promptedCount": null
+  },
+  {
+    "id": "j2",
+    "title": "Software Engineering Intern",
+    "company": "Notion",
+    "location": "San Francisco, CA",
+    "pay": "$55/hr",
+    "type": "Internship",
+    "applyType": "handshake",
+    "postedDaysAgo": 14,
+    "lastRecruiterActionDaysAgo": 3,
+    "promptedCount": null
+  },
+  {
+    "id": "j3",
+    "title": "Software Engineer Intern",
+    "company": "Duolingo",
+    "location": "Pittsburgh, PA",
+    "pay": "$50/hr",
+    "type": "Internship",
+    "applyType": "handshake",
+    "postedDaysAgo": 45,
+    "lastRecruiterActionDaysAgo": 21,
+    "promptedCount": null
+  },
+  {
+    "id": "j4",
+    "title": "Software Engineering Intern",
+    "company": "Stripe",
+    "location": "Seattle, WA",
+    "pay": "$58/hr",
+    "type": "Internship",
+    "applyType": "external",
+    "postedDaysAgo": 30,
+    "lastRecruiterActionDaysAgo": null,
+    "promptedCount": 60
+  },
+  {
+    "id": "j5",
+    "title": "Software Engineering Intern",
+    "company": "Databricks",
+    "location": "Mountain View, CA",
+    "pay": "$56/hr",
+    "type": "Internship",
+    "applyType": "external",
+    "postedDaysAgo": 35,
+    "lastRecruiterActionDaysAgo": null,
+    "promptedCount": 40
+  },
+  {
+    "id": "j6",
+    "title": "Software Engineer Intern",
+    "company": "Roblox",
+    "location": "San Mateo, CA",
+    "pay": "$54/hr",
+    "type": "Internship",
+    "applyType": "external",
+    "postedDaysAgo": 20,
+    "lastRecruiterActionDaysAgo": null,
+    "promptedCount": 30
+  },
+  {
+    "id": "j7",
+    "title": "Software Engineering Intern",
+    "company": "Uber",
+    "location": "San Francisco, CA",
+    "pay": "$52/hr",
+    "type": "Internship",
+    "applyType": "external",
+    "postedDaysAgo": 70,
+    "lastRecruiterActionDaysAgo": null,
+    "promptedCount": 50
+  },
+  {
+    "id": "j8",
+    "title": "Software Engineering Intern",
+    "company": "DoorDash",
+    "location": "San Francisco, CA",
+    "pay": "$50/hr",
+    "type": "Internship",
+    "applyType": "external",
+    "postedDaysAgo": 25,
+    "lastRecruiterActionDaysAgo": null,
+    "promptedCount": 25
+  },
+  {
+    "id": "j9",
+    "title": "Software Engineering Intern",
+    "company": "Western Digital",
+    "location": "Irvine, CA",
+    "pay": "$35/hr",
+    "type": "Internship",
+    "applyType": "external",
+    "postedDaysAgo": 5,
+    "lastRecruiterActionDaysAgo": null,
+    "promptedCount": 20
+  },
+  {
+    "id": "j10",
+    "title": "Applied AI Engineer Intern",
+    "company": "Silna Health",
+    "location": "New York, NY",
+    "pay": "$9–10K/mo",
+    "type": "Internship",
+    "applyType": "handshake",
+    "postedDaysAgo": 7,
+    "lastRecruiterActionDaysAgo": 6,
+    "promptedCount": null
+  }
+]

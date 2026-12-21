@@ -13,9 +13,9 @@ The prototype assigns badges to job postings based on activity.
 
 - Users who click the external link receive a check-in pop-up 2 weeks after applying.
 - The check-in collects information on the application (was there a response, no response, or did they not apply).
-- Based on those who responded, we see the rate at which the company responds.
-- If the rate from the past month's check-ins is at X%, the posting receives an **"Applicants Hear Back"** badge.
-- The "Applicants Hear Back" badge has an info button that shows how many applicants heard back.
+- Based on those who receive the check-in, we see the rate at which the company responds: heard back ÷ (prompted − didn't apply).
+- If the rate from the past month's check-ins is at 10%, the posting receives an **"Applicants Hear Back"** badge.
+- The "Applicants Hear Back" badge has an info button that shows how many applicants heard back(e.g "Based on X of Y applicants who checked in this month")
 
 Both types of badges are filterable under **"Responsive Employer."**
 

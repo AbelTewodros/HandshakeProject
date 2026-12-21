@@ -8,7 +8,8 @@ export default function JobCard({ job, badge, selected, onSelect }) {
   return (
     <article
       className={`${styles.card} ${selected ? styles.selected : ''}`}
-      onClick={() => onSelect(job.id)}
+      // Buttons inside the card (save, hide, badge info) shouldn't also select it.
+      onClick={(e) => !e.target.closest('button') && onSelect(job.id)}
     >
       <CompanyLogo name={job.company} />
       <div className={styles.body}>
@@ -27,10 +28,10 @@ export default function JobCard({ job, badge, selected, onSelect }) {
         )}
       </div>
       <div className={styles.actions}>
-        <button aria-label="Save job" onClick={(e) => e.stopPropagation()}>
+        <button aria-label="Save job" data-out-of-scope>
           <Icon name="bookmark" size={18} />
         </button>
-        <button aria-label="Hide job" onClick={(e) => e.stopPropagation()}>
+        <button aria-label="Hide job" data-out-of-scope>
           <Icon name="close" size={18} />
         </button>
       </div>

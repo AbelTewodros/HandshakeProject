@@ -8,7 +8,7 @@ import JobBadge from './JobBadge.jsx';
 import JobDescription from './JobDescription.jsx';
 import styles from './JobDetail.module.css';
 
-export default function JobDetail({ job, badge }) {
+export default function JobDetail({ job, badge, onApplyExternal }) {
   if (!job) return <div className={styles.empty}>Select a job to see details</div>;
 
   return (
@@ -30,19 +30,24 @@ export default function JobDetail({ job, badge }) {
       )}
 
       <div className={styles.actions}>
-        <button className={styles.secondary}>
+        <button className={styles.secondary} data-out-of-scope>
           <Icon name="bookmark" size={18} />
           Save
         </button>
-        <button className={styles.secondary}>
+        <button className={styles.secondary} data-out-of-scope>
           Share
           <Icon name="chevronDown" size={16} />
         </button>
-        <button className={styles.primary}>
+        <button
+          className={styles.primary}
+          // Only the external flow is built; Handshake's in-app apply stays out of scope.
+          data-out-of-scope={!isExternalApply(job) || undefined}
+          onClick={isExternalApply(job) ? () => onApplyExternal(job) : undefined}
+        >
           {getApplyButtonLabel(job)}
           {isExternalApply(job) && <Icon name="external" size={16} />}
         </button>
-        <button className={styles.more} aria-label="More options">
+        <button className={styles.more} aria-label="More options" data-out-of-scope>
           <Icon name="more" size={20} />
         </button>
       </div>

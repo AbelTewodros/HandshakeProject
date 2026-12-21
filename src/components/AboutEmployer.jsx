@@ -5,7 +5,7 @@ export default function AboutEmployer({ job }) {
     <section className={styles.section}>
       <h2 className={styles.heading}>About {job.company}</h2>
       <p className={styles.text}>{job.about}</p>
-      <a href="#" className={styles.link}>
+      <a href="#" className={styles.link} data-out-of-scope>
         Learn more about {job.company}
       </a>
     </section>

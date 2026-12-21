@@ -1,5 +1,4 @@
 import { formatPostedAge } from '../lib/format.js';
-import ApplyBadge from './ApplyBadge.jsx';
 import CompanyLogo from './CompanyLogo.jsx';
 import Icon from './Icon.jsx';
 import styles from './JobCard.module.css';
@@ -20,7 +19,6 @@ export default function JobCard({ job, selected, onSelect }) {
         <div className={styles.meta}>
           {job.location} · {formatPostedAge(job.postedDaysAgo)}
         </div>
-        <ApplyBadge job={job} />
       </div>
       <div className={styles.actions}>
         <button aria-label="Save job" onClick={(e) => e.stopPropagation()}>

@@ -9,9 +9,13 @@ function tintFor(name) {
   return TINTS[hash % TINTS.length];
 }
 
-export default function CompanyLogo({ name }) {
+export default function CompanyLogo({ name, size = 40 }) {
   return (
-    <div className={styles.logo} style={{ background: tintFor(name) }} aria-hidden="true">
+    <div
+      className={styles.logo}
+      style={{ background: tintFor(name), width: size, height: size, fontSize: size * 0.45 }}
+      aria-hidden="true"
+    >
       {name.charAt(0)}
     </div>
   );

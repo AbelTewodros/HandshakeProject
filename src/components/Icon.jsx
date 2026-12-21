@@ -19,6 +19,11 @@ const PATHS = {
   rocket: <><path d="M14 4c3-1 6-1 6-1s0 3-1 6l-7 7-5-5z" /><path d="M8 12l-4 1 3-4M12 16l-1 4 4-3M5 19l2-2" /></>,
   qr: <><rect x="4" y="4" width="6" height="6" /><rect x="14" y="4" width="6" height="6" /><rect x="4" y="14" width="6" height="6" /><path d="M14 14h2v2h-2zM18 18h2v2h-2zM14 18h2" /></>,
   chevronRight: <path d="M9 6l6 6-6 6" />,
+  money: <><rect x="3" y="7" width="16" height="11" rx="1.5" /><circle cx="11" cy="12.5" r="2.5" /><path d="M6 4h15v11" /></>,
+  pin: <><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0113 0c0 5-6.5 11-6.5 11z" /><circle cx="12" cy="10" r="2.5" /></>,
+  info: <><circle cx="12" cy="12" r="8.5" /><path d="M12 11v5M12 8v.01" /></>,
+  more: <path d="M5 12h.01M12 12h.01M19 12h.01" strokeWidth="2.4" />,
+  external: <><path d="M14 4h6v6M20 4l-9 9" /><path d="M18 14v5a1 1 0 01-1 1H5a1 1 0 01-1-1V7a1 1 0 011-1h5" /></>,
 };
 
 export default function Icon({ name, size = 20, className }) {

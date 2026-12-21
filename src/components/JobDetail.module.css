@@ -1,0 +1,91 @@
+.detail {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 32px 32px 0;
+}
+
+.empty {
+  padding: 48px;
+  color: var(--color-text-muted);
+  text-align: center;
+}
+
+.employer {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.employer > :first-child {
+  border-radius: 10px;
+}
+
+.company {
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.industry {
+  margin-top: 4px;
+  font-size: 16px;
+}
+
+.title {
+  margin: 18px 0 16px;
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+.posted {
+  margin: 0 0 20px;
+  font-size: 15px;
+  color: #2e2e2e;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.secondary,
+.primary {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 40px;
+  padding: 0 20px;
+  border-radius: var(--radius-md);
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.secondary {
+  border: 1px solid var(--color-border-strong);
+  background: var(--color-bg);
+}
+
+.secondary:hover {
+  background: var(--color-bg-hover);
+}
+
+.primary {
+  border: 0;
+  background: var(--color-brand-dark);
+  color: #fff;
+}
+
+.primary:hover {
+  background: #1b3236;
+}
+
+.more {
+  margin-left: 12px;
+  padding: 8px;
+  border: 0;
+  background: none;
+}

@@ -41,7 +41,7 @@
 }
 
 .meta {
-  margin: 8px 0 10px;
+  margin-top: 8px;
   font-size: 12px;
   color: var(--color-text-muted);
 }
